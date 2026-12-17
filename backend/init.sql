@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS notes (
+    id SERIAL PRIMARY KEY,
+    title TEXT NOT NULL,
+    content TEXT NOT NULL DEFAULT '',
+    created_at DATE NOT NULL DEFAULT CURRENT_DATE
+);
